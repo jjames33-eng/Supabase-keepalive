@@ -12,7 +12,7 @@ jobs:
       - name: Ping Supabase
         run: |
           curl -s \
-            -H "apikey: sb_publishable_9toUPW_dTEOh_6L9qZOraQ_p3saq4Zh" \
-            -H "Authorization: Bearer sb_publishable_9toUPW_dTEOh_6L9qZOraQ_p3saq4Zh" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsanNvanR5YWN2emlxcW9rbmNzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0MDg1MzQsImV4cCI6MjA5Nzk4NDUzNH0.sphtCyy0BKK4REYz2qd4su1fDPtuqZOVUvkedXU_fgY" \
+            -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsanNvanR5YWN2emlxcW9rbmNzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0MDg1MzQsImV4cCI6MjA5Nzk4NDUzNH0.sphtCyy0BKK4REYz2qd4su1fDPtuqZOVUvkedXU_fgY" \
             "https://yljsojtyacvziqqokncs.supabase.co/rest/v1/properties?select=id&limit=1"
           echo "Ping complete"
