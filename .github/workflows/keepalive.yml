@@ -2,7 +2,7 @@ name: Keep Supabase Alive
 
 on:
   schedule:
-    - cron: '0 14 * * 1'  # Every Monday at 9 AM Eastern
+    - cron: '0 14 */6 * *'
   workflow_dispatch:       # Allows manual trigger from GitHub
 
 jobs:
